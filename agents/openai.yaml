@@ -1,0 +1,4 @@
+interface:
+  display_name: "教案生成器"
+  short_description: "根据课程主题和EXTEND.md生成完整教案 Markdown 与 draw.io 流程图"
+  default_prompt: "使用 $lesson-plan-generator 根据这节课的主题生成完整的8项教案.md和draw.io流程图，并输出到教案/主题文件夹。"
